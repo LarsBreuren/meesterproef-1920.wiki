@@ -1,0 +1,16 @@
+# Week 1
+In de eerst week heb ik mij vooral gericht op wat de standaard oplossingen waren om een website accessible te maken.
+Dit helpt tot een zekere hoogte, het zijn vooral regeltjes die ervoor zorgen dat de basis werkt. Maar voor een opdracht zo specifiek en complex als het Rijksmuseum ging dat natuurlijk niet werken. Ik ben dus erg bezig geweest met wat is de huidige staat en waarom is dit niet of of wat ontbreekt er? Naast dit onderzoek ben ik bezig geweest met de eerste schetsen/wireframes/debrief etc. 
+
+# Week 2
+In week 2 heb ik samen met Rick onderzoek gedaan naar hoe andere bedrijven dit probleem oplossen, leuke is, dat doen ze niet. Grote bedrijven als walibi, het stedelijk museum, de efteling en zelfs Disneyland Parijs hebben soortgelijk problemen, namelijk dat de website niet 100% toegankelijk is. Je komt op elke website wel iets tegen wat niet lekker werkt of verwarrend is voor een bepaalde groep gebruikers. Waar de focus van ons nu op lag was het uitvogelen wat het geen was dat precies niet lekker werkt of wat een pijnpunt is(note: dit onderzoek staat op de github page van ons project [hierzo](https://github.com/charder001/meesterproef-rijksmuseum/wiki/Competitie-analyse). 
+We zijn in deze week ook begonnen met ons eerst echte prototype, wat ik geleerd heb is hoe je een onderzoek kunt gebruiken bij het designen van een prototype, ik wist immers wat niet of wel lekker werkte in onze test.
+
+# Week 3
+In week 2 hebben we goede feedback ontvangen van het team van Q42 waarmee we verder zijn gegaan. Dit zette ons aan het denken. Ik heb de flow in m'n hoofd wel 100x veranderd en in het echt heb ik dit minstens ook wel voor de helft gedaan. Een goede ticket flow maken viel nog best tegen, enorm veel haken en ogen en kans op dead ends.
+In deze week heb ik vooral veel in andere schoenen moeten staan, hoe zouden zij dit gebruiken, hoe pakken ze dit aan etc.
+
+
+# Week 4
+Prototype was aan een nieuwe styling toe, maar ook de flow moest aangepast worden. Hier hebben we feedback op gekregen en zodoende ben ik dus aan de slag gegaan met het ontwikkelen van een nieuwe flow. Ook heb ik de styling verbeterd zodat de designers beter konden meekijken. Het voorgaande prototype was qua flow en functionaliteit zoals ik het wilde maar qua styling liet het wat liggen, wat jammer was want zo kon ik niet veel feedback ontvangen van de designers. 
+
