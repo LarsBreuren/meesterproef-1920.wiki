@@ -37,3 +37,4 @@ My first project during the minor i pretty much just ignored every convention be
 
 # Resources
 - [Multidots article](https://www.multidots.com/importance-of-code-quality-and-coding-standard-in-software-development/)
+[Wikipedia](https://en.wikipedia.org/wiki/Coding_conventions)
