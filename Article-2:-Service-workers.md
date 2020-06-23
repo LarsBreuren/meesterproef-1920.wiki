@@ -12,6 +12,7 @@ Just like a native app, you can send push notifications with service workers!
 
 ## feature detection
 `if ('serviceWorker' in navigator) {`
+
 Will detect if service workers are supported before registering one.
 
 # Life cycle of a service worker
