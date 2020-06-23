@@ -7,7 +7,7 @@ The conventions can be about:
 - Statements
 - White spacing
 
-## Pros
+## Why would you use them?
 When you follow these rules for the specific programming language that you work with your overal code will become better. For a company code conventions can be specified in a document that the programmers use.
 The performance of projects also improve, when using best practice code the risk that a website or software performes bad is alot lower when ignoring the conventions. 
 Another thing to keep in mind is that the security may lack when ignoring. This is caused by the fact that if the code is inconsistent the chance that it contains bugs and errors is bigger. This can be avoided when using conventions
