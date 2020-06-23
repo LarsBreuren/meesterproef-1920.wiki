@@ -21,6 +21,71 @@ First the service workers registers with JavaScript. This triggers the install p
 
 ![sw-lifecycle](https://user-images.githubusercontent.com/43336468/85407447-82426300-b563-11ea-9a7b-ce0ec8c3a0ff.png)
 
+# What do you need for a service worker?
+To have a service worker up and running you need to make sure that it runs at a HTTPS domain. This is to make sure the service worker doesnt fall in the wrong hands. Note that during developing stage a service worker will work on localhost.
+
+Also some browsers might not support it (yet). Firefox, Chrome, Opera are supporting service workers as of now. Edge and Safari are working on it in future updates.
+
+# How to use a service worker?
+Here is how: Just like in the life cycle you have to register it like so:
+
+`if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('/sw.js').then(function(registration) {
+      // Registration was successful
+      console.log('ServiceWorker registration successful with scope: ', registration.scope);
+    }, function(err) {
+      // registration failed :(
+      console.log('ServiceWorker registration failed: ', err);
+    });
+  });
+}
+`
+
+This code basicly checks if your browser support service workers and if so registers it.
+
+After this you install the service worker:
+`self.addEventListener('install', function(event) {
+  // Perform install steps
+});
+`
+In here you can cache important static files like CSS, offline page etc. like this:
+`var CACHE_NAME = 'my-site-cache-v1';
+var urlsToCache = [
+  '/',
+  '/styles/main.css',
+  '/script/main.js'
+];
+self.addEventListener('install', function(event) {
+  // Perform install steps
+  event.waitUntil(
+    caches.open(CACHE_NAME)
+      .then(function(cache) {
+        console.log('Opened cache');
+        return cache.addAll(urlsToCache);
+      })
+  );
+});
+`
+
+When all is up and running you want to give returns with your cached files. This block of code shows you how to:
+`self.addEventListener('fetch', function(event) {
+  event.respondWith(
+    caches.match(event.request)
+      .then(function(response) {
+        // Cache hit - return response
+        if (response) {
+          return response;
+        }
+        return fetch(event.request);
+      }
+    )
+  );
+});
+`
+
+Those are the basics of a service worker. To learn more about them check the links below!
+* Dont forget to follow and fork if you like the content!
 
 
 # Resources
