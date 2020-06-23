@@ -51,6 +51,7 @@ After this you install the service worker:
   // Perform install steps
 });
 `
+
 In here you can cache important static files like CSS, offline page etc. like this:
 
 `var CACHE_NAME = 'my-site-cache-v1';
