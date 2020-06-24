@@ -85,7 +85,8 @@ What i also did was adding the gulp task to my package.json so when i start the 
     "watch": "gulp watch"
   },
 ```
-
+# Conclusion
+At first I was skeptical about fly but in the end I was very satisfied. I will definitely use it in subsequent projects!
 
 
 
