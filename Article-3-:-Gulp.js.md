@@ -10,7 +10,9 @@ Gulp is a task runner that can automate the following tasks for you:
 # How to use gulp?
 
 Firstly you have to install the gulp npm package as so:
-```javascriptnpm install --save-dev gulp```
+```javascript 
+npm install --save-dev gulp
+```
 
 After this you gave to create a  gulp file where you can put in your tasks.
 Sample of a basic gulp file: 
