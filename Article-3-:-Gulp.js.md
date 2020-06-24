@@ -1,0 +1,80 @@
+![0 X0LAkMUbcG5HivR3](https://user-images.githubusercontent.com/43336468/85553432-3acfdb80-b624-11ea-9b0d-5faf79ab83ba.jpg)
+
+# What is gulp even?
+Gulp is a task runner that can automate the following tasks for you:
+- Bundle en minify CSS files
+- refresh your browser when you save a file
+- Less/Sass compilation
+- Watch your files
+
+# How to use gulp?
+
+Firstly you have to install the gulp npm package as so:
+`npm install --save-dev gulp`
+
+After this you gave to create a  gulp file where you can put in your tasks.
+Sample of a basic gulp file: 
+
+`var gulp = require('gulp');
+
+gulp.task('hello-world', function() {
+  console.log('hello world');
+});`
+
+# How did i use gulp?
+When i first learned about gulp i wasnt that enthusiastic about it. But then i started using it in one of my projects to improve my workflow.
+And the second i started using it i was very pleased with it. The first function i used was bundling .CSS files, this way i could seperate my styling files. This created a nice overview of what files i had and what they did and in the end gulp bundled them all to use for my website. 
+After this started to automate this process, i was tired of starting the gulp function everytime i had to bundle the files.
+
+My function looked something like this:
+`gulp.task('buildCss', () => {
+  return gulp.src('public/css/*.css')
+  .pipe(concat('style.css'))
+});`
+
+And with the following line added it was automated:
+`gulp.task('watch', function(){
+    gulp.watch('public/css/*.css', gulp.series('buildCss'))
+});`
+
+Now to increase performance i added the cleanCSS package to also minify the bundled css file once one of the seperate css files was saved.
+The following lines show how i did that ( note that i did at them to my original buildCss function:
+
+`.pipe(cleanCSS({compatibility: 'ie8'}))
+  .pipe(gulp.dest('public/css/minified'));`
+
+So what i had now was a folder with seperated .CSS files (nav.css, responsive.css, basicStyle.css etc.). And when i saved one of those the .css files were bundled -> minified. This increased performance and my workflow.
+
+This is how my file looked like in the end:
+`const gulp = require('gulp');
+const cleanCSS = require('gulp-clean-css');
+const concat = require('gulp-concat-css');
+
+gulp.task('buildCss', () => {
+  return gulp.src('public/css/*.css')
+  .pipe(concat('style.css'))
+  .pipe(cleanCSS({compatibility: 'ie8'}))
+  .pipe(gulp.dest('public/css/minified'));
+});
+
+gulp.task('watch', function(){
+    gulp.watch('public/css/*.css', gulp.series('buildCss'))
+});`
+
+What i also did was adding the gulp task to my package.json so when i start the server buildCss is started as well, so the build was always up to date and minified. I did it like this:
+
+`  "main": "server.js",
+  "scripts": {
+    "prestart": "npm run build",
+    "start": "npx nodemon",
+    "predev": "npm run build ",
+    "dev": "nodemon index.js",
+    "build": "gulp buildCss",
+    "watch": "gulp watch"
+  },`
+
+
+
+
+# Resources
+[Bandonclapp article](http://brandonclapp.com/what-is-gulp-js-and-why-use-it/)
