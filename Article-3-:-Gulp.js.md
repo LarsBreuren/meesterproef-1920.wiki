@@ -74,7 +74,8 @@ gulp.task('watch', function(){
 
 What i also did was adding the gulp task to my package.json so when i start the server buildCss is started as well, so the build was always up to date and minified. I did it like this:
 
-`  "main": "server.js",
+```javascript
+  "main": "server.js",
   "scripts": {
     "prestart": "npm run build",
     "start": "npx nodemon",
@@ -82,7 +83,8 @@ What i also did was adding the gulp task to my package.json so when i start the 
     "dev": "nodemon index.js",
     "build": "gulp buildCss",
     "watch": "gulp watch"
-  },`
+  },
+```
 
 
 
