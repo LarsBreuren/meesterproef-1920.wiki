@@ -100,7 +100,6 @@ gulp.task('images', function () {
 
 The same goes fore JavaScript, you can automaticly clean up your code with the following function:
 ```javascript
-// Script task
 gulp.task('scripts', function () {
     return gulp.src('scripts/*.js')
         .pipe(uglify())
