@@ -30,7 +30,8 @@ Also some browsers might not support it (yet). Firefox, Chrome, Opera are suppor
 Here is how: Just like in the life cycle you have to register it like so:
 
 
-`if ('serviceWorker' in navigator) {
+```javascript
+if ('serviceWorker' in navigator) {
   window.addEventListener('load', function() {
     navigator.serviceWorker.register('/sw.js').then(function(registration) {
       // Registration was successful
@@ -41,7 +42,7 @@ Here is how: Just like in the life cycle you have to register it like so:
     });
   });
 }
-`
+```
 
 This code basicly checks if your browser support service workers and if so registers it.
 
@@ -54,7 +55,8 @@ After this you install the service worker:
 
 In here you can cache important static files like CSS, offline page etc. like this:
 
-`var CACHE_NAME = 'my-site-cache-v1';
+```javascript
+var CACHE_NAME = 'my-site-cache-v1';
 var urlsToCache = [
   '/',
   '/styles/main.css',
@@ -70,11 +72,12 @@ self.addEventListener('install', function(event) {
       })
   );
 });
-`
+```
 
 When all is up and running you want to give returns with your cached files. This block of code shows you how to:
 
-`self.addEventListener('fetch', function(event) {
+```javascript
+self.addEventListener('fetch', function(event) {
   event.respondWith(
     caches.match(event.request)
       .then(function(response) {
@@ -87,7 +90,7 @@ When all is up and running you want to give returns with your cached files. This
     )
   );
 });
-`
+```
 
 Those are the basics of a service worker. To learn more about them check the links below!
 * Dont forget to follow and fork if you like the content!
