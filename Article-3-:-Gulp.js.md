@@ -1,7 +1,7 @@
 ![0 X0LAkMUbcG5HivR3](https://user-images.githubusercontent.com/43336468/85553432-3acfdb80-b624-11ea-9b0d-5faf79ab83ba.jpg)
 
 # What is gulp even?
-Gulp is a task runner that can automate the following tasks for you:
+Gulp is a task runner build on Node.js and NPM that can automate the following tasks for you:
 - Bundle en minify CSS files
 - refresh your browser when you save a file
 - Less/Sass compilation
@@ -85,8 +85,32 @@ What i also did was adding the gulp task to my package.json so when i start the 
     "watch": "gulp watch"
   },
 ```
+
+# Some cool stuff i didn't use but gulp does offer
+After my last project i've read that gulp can do image tasks af well. What this means is that gulp can optimize images for you! You just have to give the source map and an output folder, run the task and voilá!
+Example of the image task:
+
+```javascript
+gulp.task('images', function () {
+    return gulp.src('images/*.{png,gif,jpg}')
+        .pipe(imagemin())
+        .pipe(gulp.dest('dist/images/'));
+});
+```
+
+The same goes fore JavaScript, you can automaticly clean up your code with the following function:
+```javascript
+// Script task
+gulp.task('scripts', function () {
+    return gulp.src('scripts/*.js')
+        .pipe(uglify())
+        .pipe(gulp.dest('scripts/'));
+});
+```
+
 # Conclusion
 At first I was skeptical about fly but in the end I was very satisfied. I will definitely use it in subsequent projects!
+I've also seen some more cool features that gulp has, with JavaScript for example. Things like running unit tests and code analysis, 
 
 
 
