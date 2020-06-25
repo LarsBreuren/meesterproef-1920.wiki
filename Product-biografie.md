@@ -5,21 +5,22 @@ In de eerst week zijn we gelijk begonnen met een competitie analyse om te kijken
 Hieronder enkele voorbeelden websites die ik onderzocht heb om mijn eerste wireframe mee te maken.
 
 ### Walibi
+Slimme manier hoe de tickets gescheiden werden, de abonnementhouders hadden een aparte tab. Op deze manier was een een duidelijk overzicht van de tickets. 
+
 ![Screenshot_2](https://user-images.githubusercontent.com/43336468/82891190-9dfb1f00-9f4d-11ea-899e-2f0ab73a5890.png)
 
-Slimme manier hoe de tickets gescheiden werden, de abonnementhouders hadden een aparte tab. Op deze manier was een een duidelijk overzicht van de tickets. 
- 
 ### Disney
-![Screenshot_1](https://user-images.githubusercontent.com/43336468/82891192-9f2c4c00-9f4d-11ea-9fc1-48e1bc21db94.png)
-
 Disney werkte vooral met kleuren, door deze slim te koppelen aan bepaalde data schepte dit een verband. Echter werd de pagina wel erg druk en wat minder overzichtelijk.
 
-### Stedelijk museum: 
-![Screenshot_4](https://user-images.githubusercontent.com/43336468/82891193-9f2c4c00-9f4d-11ea-84fd-36fc8d83232d.png)
+![Screenshot_1](https://user-images.githubusercontent.com/43336468/82891192-9f2c4c00-9f4d-11ea-9fc1-48e1bc21db94.png)
 
+### Stedelijk museum
 Het stedelijk museum hanteerde een zeer minimalistisch design. Wat eerst erg fijn werkte werd later een stuk minder omdat er een enorme dropdown  naar voren kwam. Dit was voor mij al vrij storend dus kan me niet voorstellen wat iemand met een screenreader van deze website vindt.
 
+![Screenshot_4](https://user-images.githubusercontent.com/43336468/82891193-9f2c4c00-9f4d-11ea-84fd-36fc8d83232d.png)
+
 ### Efteling
+Efteling heeft een erg fijne layout, duidelijk stappen en een goede hiërarchie. Echter was deze niet volledig te bedienen met een toetsenbord. Wellicht dat we hier wat mee kunnen.
+
 ![Screenshot_3](https://user-images.githubusercontent.com/43336468/82891194-9fc4e280-9f4d-11ea-8628-267156e6b1c6.png)
 
-Efteling heeft een erg fijne layout, duidelijk stappen en een goede hiërarchie. Echter was deze niet volledig te bedienen met een toetsenbord. Wellicht dat we hier wat mee kunnen.
