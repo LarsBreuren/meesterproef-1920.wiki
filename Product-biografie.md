@@ -115,3 +115,6 @@ Oud:
 Nieuw:
 ![ticket - new](https://user-images.githubusercontent.com/43336468/85735324-da14d180-b6fd-11ea-90ac-985eeb78f3bf.png)
 
+# Week 5
+## Testen
+Nu de nieuwe styling overal is toegepast is het tijd om te testen. Testen op gebruik van een screenreader, testen op gebruik van enkel toetsenbord, testen op een logische flow. Helaas waren de testpersonen van Q42 & Larissa niet beschikbaar deze week om te testen. Dus hebben we zelf tot in de puntjes getest om te zorgen dat de screenreader op elke pagina optimaal werkt. Ook heb ik deze week een hoop zorg besteed aan het verbeteren van de flow met een toetsenbord. Verder zijn er testen gedaan met mensen die vaker een museum bezoeken om te testen of de flow inderdaad goed werkte. Achter de schermen zijn er op de website deze week veel dingen veranderd, zelf ben ik erg tevreden met het eindresultaat.
