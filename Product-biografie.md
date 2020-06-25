@@ -47,6 +47,7 @@ Deze week stond in het teken van het prototype uitbouwen. Niet qua styling maar 
 Voor de datumselectie heb ik een alternatieve datapicker gebouwd. Deze selecteert de datum op basis van 3 dropdowns. 
 In de eerste dropdown selecteer je de maand, vervolgens de week en dan laat de laatste dropdown de beschikbare dagen voor die week zien.
 Dit is gemaakt om het scenario van het Stedelijk museum te voorkomen. het zijn eigenlijk 2 filters die vervolgens de opties laten zien die je over hebt. Dit leverde echter wel bijzonder code op, maar ik heb wel veel geleerd van dit experiment.
+Ook is de flow een aantal keer verschoven deze week, zo was ik steeds aan het puzzelen welke volgorde de minste dead-ends opleverde. Dit viel nog zwaar tegen om goed in kaart te brengen. We hebben hier met z'n tweeën veel tijd aan besteed om uiteindelijk tot een optimale flow te komen.
 
 Voorbeeld hoe de JavaScript dit afhandelde:
 
@@ -85,5 +86,32 @@ let week3 = {
 };
 ```
 
+# Week 4
+## Chrono 
+In deze week is Chrono in de app definitief geïmplementeerd. Eerder hebben we testen gedaan en deze waren goed verlopen waardoor Chrono nu de 3 dropdowns heeft vervangen om de natuurlijke input voor datums te voorzien. Dit betekend dat bezoekers in een invoerveld termen als: 'morgen, volgende week, next friday etc.' kunnen invoeren waarna de Chrono library deze koppelt aan de juiste datum. Dit werkte erg goed en ook in diverse talen. Q42 was hier ook erg enthousiast over maar was het met ons eens dat we ook een 'reguliere' date picker moesten implementeren. Mensen die moteriek beperkt zijn kunnen namelijk wel hun toetsenbord gebruiken voor bediening maar wat lastiger om termen te typen. Hier waren wij het mee eens en dus hebben we dat zo gemaakt. 
+De planning voor volgende week is testen, testen en testen. En op basis van deze testen de flow optimaliseren.
 
+Datum selectie: 
+![datum](https://user-images.githubusercontent.com/43336468/85734677-79859480-b6fd-11ea-92a3-c39cf0e2f214.png)
+
+## Broodnodige styling
+Wat we zelf al vonden werd bevestigd door Vasilis. De styling was verschrikkelijk. De focus lag volledig op de flow en functies, de css files waren al 2 weken niet aangeraakt. Deze week heb ik de styling dus volledig op de schop gegooid. Ik heb de flow en functies niet aangeraakt maar derest van het project is volledig veranderd. Zie hieronder enkele voorbeeld van before & afters.
+
+### Home pagina
+Oud:
+![home - old](https://user-images.githubusercontent.com/43336468/85735322-da14d180-b6fd-11ea-9db5-442fa8bebc0e.png)
+Nieuw:
+![home - new](https://user-images.githubusercontent.com/43336468/85735309-d8e3a480-b6fd-11ea-8c47-f844a4a958a9.png)
+
+### Tour pagina
+Oud:
+![tour - old](https://user-images.githubusercontent.com/43336468/85735305-d84b0e00-b6fd-11ea-8f12-9653bccd2b6a.png)
+Nieuw:
+![tour - new](https://user-images.githubusercontent.com/43336468/85735288-d6814a80-b6fd-11ea-8502-3e89a3d3cb73.png)
+
+### Ticket pagina
+Oud:
+![ticket - old](https://user-images.githubusercontent.com/43336468/85735331-daad6800-b6fd-11ea-961a-767ab24eb949.png)
+Nieuw:
+![ticket - new](https://user-images.githubusercontent.com/43336468/85735324-da14d180-b6fd-11ea-90ac-985eeb78f3bf.png)
 
