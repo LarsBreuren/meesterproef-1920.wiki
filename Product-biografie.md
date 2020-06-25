@@ -43,7 +43,7 @@ Ook wil ik expirimenteren met verschillende manieren om een datum te selecteren.
 
 
 # Week 3
-## Deze week stond in het teken van het prototype uitbouwen. Niet qua styling maar qua features. 
+Deze week stond in het teken van het prototype uitbouwen. Niet qua styling maar qua features. 
 Voor de datumselectie heb ik een alternatieve datapicker gebouwd. Deze selecteert de datum op basis van 3 dropdowns. 
 In de eerste dropdown selecteer je de maand, vervolgens de week en dan laat de laatste dropdown de beschikbare dagen voor die week zien.
 Dit is gemaakt om het scenario van het Stedelijk museum te voorkomen. het zijn eigenlijk 2 filters die vervolgens de opties laten zien die je over hebt. Dit leverde echter wel bijzonder code op, maar ik heb wel veel geleerd van dit experiment.
