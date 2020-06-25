@@ -42,5 +42,32 @@ Ook wil ik expirimenteren met verschillende manieren om een datum te selecteren.
 ![Screenshot_1](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
 
 
+# Week 3
+## Deze week stond in het teken van het prototype uitbouwen. Niet qua styling maar qua features. 
+Voor de datumselectie heb ik een alternatieve datapicker gebouwd. Deze selecteert de datum op basis van 3 dropdowns. 
+In de eerste dropdown selecteer je de maand, vervolgens de week en dan laat de laatste dropdown de beschikbare dagen voor die week zien.
+Dit is gemaakt om het scenario van het Stedelijk museum te voorkomen. het zijn eigenlijk 2 filters die vervolgens de opties laten zien die je over hebt. Dit leverde echter wel bijzonder code op, maar ik heb wel veel geleerd van dit experiment.
+
+Voorbeeld hoe de JavaScript dit afhandelde:
+
+```javascript
+let week2 = {
+    1: 'Maandag 8',
+    2: 'Dinsdag 9',
+    3: 'Woensdag 10',
+    4: 'Donderdag 11',
+    5: 'Vrijdag 12',
+    6: 'Zaterdag 13',
+    7: 'Zondag 14',
+    8: 'Maandag 8',
+    9: 'Dinsdag 9',
+    10: 'Woensdag 10',
+    11: 'Donderdag 11',
+    12: 'Vrijdag 12',
+    13: 'Zaterdag 13',
+    14: 'Zondag 14',
+};
+```
+
 
 
