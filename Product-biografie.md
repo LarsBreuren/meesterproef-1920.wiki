@@ -34,5 +34,13 @@ Wireframes:
 ![wire2](https://user-images.githubusercontent.com/43336468/85730009-98822780-b6f9-11ea-8c6e-167745f72a94.png)
 
 
+# Week 2
+## 1e werkende prototype
+Vanuit de wireframes en de feedback van Q42 is het eerste prototype gemaakt. 
+Deze week is de planning om het prototype uit te bouwen naar een volledige flow zodat we de volgorde kunnen analyseren en optimaliseren.
+Ook wil ik expirimenteren met verschillende manieren om een datum te selecteren. Q42 gooide een interessant balletje hierover op, maar voor nu is het werken aan de flow.
+![Screenshot_1](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
+
+
 
 
