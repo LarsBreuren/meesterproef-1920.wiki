@@ -25,11 +25,12 @@ Efteling heeft een erg fijne layout, duidelijk stappen en een goede hiërarchie.
 ![Screenshot_3](https://user-images.githubusercontent.com/43336468/82891194-9fc4e280-9f4d-11ea-8628-267156e6b1c6.png)
 
 ## Wireframe
-Op basis van de info die we hebben gekregen van Q42 & het Rijksmuseum en de competitie analyse heb ik deze wireframe gemaakt:
-
+Op basis van de info die we hebben gekregen van Q42 & het Rijksmuseum en de competitie analyse heb ik deze wireframe gemaakt.
+Hier laat ik zien hoe ik de flow wil vormgeven en wat ik per pagina wil laten zien. Deze hebben we ook gebruikt om aan Q42 te presenteren.
+Wireframes:
 ![wire1](https://user-images.githubusercontent.com/43336468/85730014-991abe00-b6f9-11ea-9274-1837d426891f.png)
 ![wire2](https://user-images.githubusercontent.com/43336468/85730009-98822780-b6f9-11ea-8c6e-167745f72a94.png)
 
-Hier laat ik zien hoe ik de flow wil vormgeven en wat ik per pagina wil laten zien. Deze hebben we ook gebruikt om aan Q42 te presenteren.
+
 
 
