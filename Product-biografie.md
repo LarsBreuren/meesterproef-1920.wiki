@@ -67,6 +67,22 @@ let week2 = {
     13: 'Zaterdag 13',
     14: 'Zondag 14',
 };
+let week3 = {
+    1: 'Maandag 15',
+    2: 'Dinsdag 16',
+    3: 'Woensdag 17',
+    4: 'Donderdag 18',
+    5: 'Vrijdag 19',
+    6: 'Zaterdag 20',
+    7: 'Zondag 21',
+    15: 'Maandag 15',
+    16: 'Dinsdag 16',
+    17: 'Woensdag 17',
+    18: 'Donderdag 18',
+    19: 'Vrijdag 19',
+    20: 'Zaterdag 20',
+    21: 'Zondag 21',
+};
 ```
 
 
