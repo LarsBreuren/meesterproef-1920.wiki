@@ -6,6 +6,10 @@ Ook heb ik samen met Rick onderzoek gedaan naar hoe andere bedrijven dit problee
 Hier schrok ik wel van, dat gaan wij beter doen!
 Naast dit onderzoek ben ik bezig geweest met de eerste schetsen/wireframes/debrief om de eerste ideeën visueel te maken.
 
+1e wireframe 
+![wire1](https://user-images.githubusercontent.com/43336468/85730014-991abe00-b6f9-11ea-9274-1837d426891f.png)
+![wire2](https://user-images.githubusercontent.com/43336468/85730009-98822780-b6f9-11ea-8c6e-167745f72a94.png)
+
 Wat ik voor volgende week wil meenemen is dat de planning beter kan/moet. Alles was nu erg chaotisch en dingen stonden niet in verband. 
 
 
