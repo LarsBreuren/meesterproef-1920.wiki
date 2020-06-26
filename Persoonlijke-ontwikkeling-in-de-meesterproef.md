@@ -1,6 +1,7 @@
 # Week 1
 In de eerst week heb ik mij vooral gericht op wat de standaard oplossingen waren om een website accessible te maken.
 Dit helpt tot een zekere hoogte, het zijn vooral regeltjes die ervoor zorgen dat de basis werkt. Maar voor een opdracht zo specifiek en complex als het Rijksmuseum ging dat natuurlijk niet werken. Ik ben dus erg bezig geweest met wat is de huidige staat en waarom is dit niet of of wat ontbreekt er? 
+## Competitie analyse 
 Ook heb ik samen met Rick onderzoek gedaan naar hoe andere bedrijven dit probleem oplossen, leuke is, dat doen ze niet. Grote bedrijven als walibi, het stedelijk museum, de efteling en zelfs Disneyland Parijs hebben soortgelijk problemen, namelijk dat de website niet 100% toegankelijk is. Je komt op elke website wel iets tegen wat niet lekker werkt of verwarrend is voor een bepaalde groep gebruikers. Waar de focus van ons nu op lag was het uitvogelen wat het geen was dat precies niet lekker werkt of wat een pijnpunt is(note: dit onderzoek staat op de github page van ons project [hierzo](https://github.com/charder001/meesterproef-rijksmuseum/wiki/Competitie-analyse) ).
 Hier schrok ik wel van, dat gaan wij beter doen!
 Naast dit onderzoek ben ik bezig geweest met de eerste schetsen/wireframes/debrief om de eerste ideeën visueel te maken.
