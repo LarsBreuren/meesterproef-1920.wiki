@@ -9,7 +9,9 @@ Wat ik voor volgende week wil meenemen is dat de planning beter kan/moet. Alles 
 
 
 # Week 2
-We zijn in deze week begonnen met ons eerste prototype om onze ideeën en wireframes tot leven te wekken. 
+We zijn in deze week begonnen met ons eerste prototype om onze ideeën en wireframes tot leven te wekken. mooi is het niet maar het geeft wel duidelijk de flow aan waar we mee bezig zijn. Ook kan ik omdat het prototype uit HTML, CSS en JS bestaat technieken toepassen en testen waardoor het prototype beter werkt met een screenreader/toetsenbord. Ik heb voor Larissa al een website ontwikkeld die goed met een screenreader werkt, dus wat ik daar geleerd heb heb ik in grote lijnen ook toegepast op dit prototype. Wat me wel tegenviel is dat het vrij lastig is om voor anderen te denken wat de beste flow is. Hier wil ik me meer in verdiepen omdat ik van mening ben dat inleven in de gebruiker zeer waardevol is voor het design.
+
+Screenshot homepagina 1e versie prototype.
 ![Screenshot_1](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
 
 # Week 3
