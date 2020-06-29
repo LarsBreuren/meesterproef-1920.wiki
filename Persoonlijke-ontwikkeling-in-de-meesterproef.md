@@ -28,3 +28,22 @@ In deze week heb ik vooral veel in andere schoenen moeten staan, hoe zouden zij 
 # Week 4
 Prototype was aan een nieuwe styling toe, maar ook de flow moest aangepast worden. Hier hebben we feedback op gekregen en zodoende ben ik dus aan de slag gegaan met het ontwikkelen van een nieuwe flow. Ook heb ik de styling verbeterd zodat de designers beter konden meekijken. Het voorgaande prototype was qua flow en functionaliteit zoals ik het wilde maar qua styling liet het wat liggen, wat jammer was want zo kon ik niet veel feedback ontvangen van de designers. 
 
+Iteraties styling:
+
+### Home pagina
+Oud:
+![home - old](https://user-images.githubusercontent.com/43336468/85735322-da14d180-b6fd-11ea-9db5-442fa8bebc0e.png)
+Nieuw:
+![home - new](https://user-images.githubusercontent.com/43336468/85735309-d8e3a480-b6fd-11ea-8c47-f844a4a958a9.png)
+
+### Tour pagina
+Oud:
+![tour - old](https://user-images.githubusercontent.com/43336468/85735305-d84b0e00-b6fd-11ea-8f12-9653bccd2b6a.png)
+Nieuw:
+![tour - new](https://user-images.githubusercontent.com/43336468/85735288-d6814a80-b6fd-11ea-8502-3e89a3d3cb73.png)
+
+### Ticket pagina
+Oud:
+![ticket - old](https://user-images.githubusercontent.com/43336468/85735331-daad6800-b6fd-11ea-961a-767ab24eb949.png)
+Nieuw:
+![ticket - new](https://user-images.githubusercontent.com/43336468/85735324-da14d180-b6fd-11ea-90ac-985eeb78f3bf.png)
