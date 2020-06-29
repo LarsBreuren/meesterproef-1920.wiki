@@ -47,3 +47,11 @@ Oud:
 ![ticket - old](https://user-images.githubusercontent.com/43336468/85735331-daad6800-b6fd-11ea-961a-767ab24eb949.png)
 Nieuw:
 ![ticket - new](https://user-images.githubusercontent.com/43336468/85735324-da14d180-b6fd-11ea-90ac-985eeb78f3bf.png)
+
+# Reflectie op basis van de rubrics
+
+| Course| Achieved| Explanation|
+| ------------- |:-------------:| -----:|
+| Web-App-From-Scratch     | yes | its an app|
+| CSS-To-The-Rescue | Yes      | it includes CSS    |
+| Progressive-Web-Apps     | yes |   its an server side app |
