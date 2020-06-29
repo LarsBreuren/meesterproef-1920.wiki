@@ -51,7 +51,7 @@ Nieuw:
 # Reflectie op basis van de rubrics
 
 | Course| Achieved| Explanation|
-| ------------- |:-------------:| -----:|
+| :------------- |:-------------| :-----|
 | Web-App-From-Scratch | yes |In mijn ogen is dit vak goed goed geïmplementeerd in de meesterproef los van dat mijn app niet een single page app is. De code is vrij netjes alleen zou consistenter kunnen. Dit kwam deels omdat ik het project met een andere student samen deed. Hier heb ik veel van geleerd. Verder gebruikt de app enkele librarys zoals chrono. |
 | CSS-To-The-Rescue | Yes      |De styling is voor meer gebruiks dan slechts styling, zo worden kleuren en vormen gebruikt om de hiërarchie aan te duiden. Ook is er gedacht aan kleurenblinden en zijn de knoppen om het gebruik vriendelijker te houden.  Er wordt in de CSS veel gebruik gemaakt van cascading en nieuwe technieken als flexbox etc. om de focus van elementen aan te duiden is in sommige gevallen gebruik gemaakt van animaties.     |
 | Progressive-Web-Apps     | Yes/no |De voor en nadelen van een client side en server side app zijn bekeken en ik heb met mijn team besloten dat een server side applicatie meer voordelen had dan een client side voor de case. Zo kon er met NodeJS & EJS eenvoudig een templating engine gemaakt worden. Draaide we website beter zonder JS & de overall performance is beter. Ook is het project zo meer schaalbaar. Er is geen server worker draaiende op het huidige prototype, al waren hier wel plannen voor om offline support te bieden. Wel is er voor gedaan aan optimalisatie om het develop process maar vooral de website performance te verhogen. Zo worden files gebundeled en geminized om voor de live versie te gebruiken.    |
