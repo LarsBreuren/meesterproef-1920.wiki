@@ -52,6 +52,9 @@ Nieuw:
 
 | Course| Achieved| Explanation|
 | ------------- |:-------------:| -----:|
-| Web-App-From-Scratch     | yes | its an app|
-| CSS-To-The-Rescue | Yes      | it includes CSS    |
-| Progressive-Web-Apps     | yes |   its an server side app |
+| Web-App-From-Scratch | yes |its an app|
+| CSS-To-The-Rescue | Yes      |it includes CSS    |
+| Progressive-Web-Apps     | yes |its an server side app |
+| Browser-Technologies | Yes      |it includes CSS    |
+| Web-Design     | yes |its an server side app |
+| Real-Time-Web     | no | Not really real time |
