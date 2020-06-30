@@ -54,6 +54,7 @@ My first project during the minor i pretty much just ignored every convention be
 function exampleLog(){
     console.log('i'm an example logFunction!');
 }
+
 //Variables
 favoriteBeer = "Hertog Jan";
 favoriteGame = "OSRS";
@@ -63,6 +64,7 @@ favoriteBike = "MT03 660";
 for (i = 0; i < 5; i++) {
   x += i;
 } 
+
 //Conditionals
 if (temperature > 20) {
   weather= "Good weather";
