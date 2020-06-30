@@ -62,14 +62,14 @@ favoriteBike = "MT03 660";
 
 //Loops
 for (i = 0; i < 5; i++) {
-  x += i;
+    x += i;
 } 
 
 //Conditionals
 if (temperature > 20) {
-  weather= "Good weather";
+    weather= "Good weather";
 } else {
-  weather= "Bad weather";
+    weather= "Bad weather";
 } 
 
 ```
