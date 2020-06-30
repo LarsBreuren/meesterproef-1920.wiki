@@ -108,7 +108,7 @@ gulp.task('scripts', function () {
 ```
 
 # Conclusion
-At first I was skeptical about fly but in the end I was very satisfied. I will definitely use it in subsequent projects!
+At first I was skeptical about gulp but in the end I was very satisfied. I will definitely use it in subsequent projects!
 I've also seen some more cool features that gulp has, with JavaScript for example. Things like running unit tests and code analysis, 
 
 
