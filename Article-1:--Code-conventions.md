@@ -46,10 +46,27 @@ My first project during the minor i pretty much just ignored every convention be
 - Make a seperate .CSS file if you write CSS for a single page.
 - Minifie .css/.js files and images to boost performance
 
+## Some code examples
+
 ```javascript
 function exampleLog(){
     console.log('i'm an example logFunction!');
 }
+
+favoriteBeer = "Hertog Jan";
+favoriteGame = "OSRS";
+favoriteBike = "MT03 660";
+
+for (i = 0; i < 5; i++) {
+  x += i;
+} 
+
+if (temperature > 20) {
+  weather= "Good weather";
+} else {
+  weather= "Bad weather";
+} 
+
 ```
 
 # Resources
