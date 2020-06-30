@@ -48,7 +48,7 @@ My first project during the minor i pretty much just ignored every convention be
 
 ```javascript
 function exampleLog(){
-    console.log('i'm an example function!');
+    console.log('i'm an example logFunction!');
 }
 ```
 
