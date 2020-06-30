@@ -26,7 +26,9 @@ In deze week heb ik vooral veel in andere schoenen moeten staan, hoe zouden zij 
 
 
 # Week 4
-Prototype was aan een nieuwe styling toe, maar ook de flow moest aangepast worden. Hier hebben we feedback op gekregen en zodoende ben ik dus aan de slag gegaan met het ontwikkelen van een nieuwe flow. Ook heb ik de styling verbeterd zodat de designers beter konden meekijken. Het voorgaande prototype was qua flow en functionaliteit zoals ik het wilde maar qua styling liet het wat liggen, wat jammer was want zo kon ik niet veel feedback ontvangen van de designers. Deze week ben ik ook aan de slag geweest met localstorage, dit was compleet nieuw voor mij. Na overleg met Joost bleek dit een goede optie te zijn om het prototype "echt" te laten werken. Nu worden alle gegevens van de ticketstraat opgeslagen en gebruikt verder in het proces. 
+Prototype was aan een nieuwe styling toe, maar ook de flow moest aangepast worden. Hier hebben we feedback op gekregen en zodoende ben ik dus aan de slag gegaan met het ontwikkelen van een nieuwe flow. Ook heb ik de styling verbeterd zodat de designers beter konden meekijken. Het voorgaande prototype was qua flow en functionaliteit zoals ik het wilde maar qua styling liet het wat liggen, wat jammer was want zo kon ik niet veel feedback ontvangen van de designers. 
+
+Deze week ben ik ook aan de slag geweest met localstorage, dit was compleet nieuw voor mij. Na overleg met Joost bleek dit een goede optie te zijn om het prototype "echt" te laten werken. Nu worden alle gegevens van de ticketstraat opgeslagen en gebruikt verder in het proces. 
 
 Iteraties styling:
 
