@@ -6,6 +6,8 @@ Before service workers you had appCache, there were some issues with this API th
 
 ## Offline support
 Yup thats right, since the workers are a script living between your app and the browser they can still operate even when the client side has no connection. With the service workers you can determine what should happen when the connection goes down.
+Another nice feature is that a serviceworker can intercept requests from your page and decide what to do with that. You can for example choose to use cached pages instead of requesting a new one to boost performance.
+
 
 ## Push notifications
 Just like a native app, you can send push notifications with service workers!
