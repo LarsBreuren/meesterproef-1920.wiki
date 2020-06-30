@@ -49,18 +49,21 @@ My first project during the minor i pretty much just ignored every convention be
 ## Some code examples
 
 ```javascript
+
+//Functions
 function exampleLog(){
     console.log('i'm an example logFunction!');
 }
-
+//Variables
 favoriteBeer = "Hertog Jan";
 favoriteGame = "OSRS";
 favoriteBike = "MT03 660";
 
+//Loops
 for (i = 0; i < 5; i++) {
   x += i;
 } 
-
+//Conditionals
 if (temperature > 20) {
   weather= "Good weather";
 } else {
