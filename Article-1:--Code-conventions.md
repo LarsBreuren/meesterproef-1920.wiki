@@ -46,6 +46,12 @@ My first project during the minor i pretty much just ignored every convention be
 - Make a seperate .CSS file if you write CSS for a single page.
 - Minifie .css/.js files and images to boost performance
 
+```javascript
+function exampleLog(){
+    console.log('i'm an example function!');
+}
+```
+
 # Resources
 - [Multidots article](https://www.multidots.com/importance-of-code-quality-and-coding-standard-in-software-development/)
 - [Wikipedia](https://en.wikipedia.org/wiki/Coding_conventions)
